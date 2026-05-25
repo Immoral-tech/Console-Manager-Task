@@ -1,0 +1,14 @@
+D:\Projects\.Net\Консольный менеджер задач\bin\Debug\net10.0\Консольный менеджер задач.exe
+D:\Projects\.Net\Консольный менеджер задач\bin\Debug\net10.0\Консольный менеджер задач.deps.json
+D:\Projects\.Net\Консольный менеджер задач\bin\Debug\net10.0\Консольный менеджер задач.runtimeconfig.json
+D:\Projects\.Net\Консольный менеджер задач\bin\Debug\net10.0\Консольный менеджер задач.dll
+D:\Projects\.Net\Консольный менеджер задач\bin\Debug\net10.0\Консольный менеджер задач.pdb
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.AssemblyInfoInputs.cache
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.AssemblyInfo.cs
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.csproj.CoreCompileInputs.cache
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.dll
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\refint\Консольный менеджер задач.dll
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.pdb
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\Консольный менеджер задач.genruntimeconfig.cache
+D:\Projects\.Net\Консольный менеджер задач\obj\Debug\net10.0\ref\Консольный менеджер задач.dll
